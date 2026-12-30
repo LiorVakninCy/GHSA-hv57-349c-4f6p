@@ -66,3 +66,12 @@ CWE-863: Incorrect Authorization. An untrusted guest can trigger existing host g
 Prerequisites: the host uses allowedMethods: 'all' and exposes an object/class containing the relevant accessor. The guest does not create or replace that host accessor. The PoC demonstrates harmless getter side effects and returned-function invocation; no arbitrary host execution or default-configuration escape is claimed. High remains deployment-dependent and subject to maintainer assessment.
 
 Related private Python policy report: https://github.com/pydantic/monty/security/advisories/GHSA-h5h9-pr4p-xg58 . This JavaScript issue has a distinct descriptor-validation root cause. Please evaluate for a private advisory/CVE and coordinate disclosure after remediation under the repository policy.
+
+---
+
+## Fix status and upstream references (2026-12-31)
+
+- **Status:** Proposed fix; open and not merged. No fixed release confirmed.
+- [Monty PR #1802](https://github.com/pydantic/monty/pull/1802) — opened 2026-12-27; addresses the reported JavaScript accessor policy behavior.
+- [Latest stable release v1.7.0](https://github.com/pydantic/monty/releases/tag/v1.7.0) — published 2026-11-24, before the report and proposed fix.
+- Advisory remains private and in triage; no CVE. Maintainer reproduced the issue but assessed severity as Low, distinct from the reporter's High submission.
